@@ -46,11 +46,13 @@ Plataforma PWA para entrenadores personales y alumnos: agenda, standby y reprogr
 
 ---
 
-## Estadísticas de GitHub
+## Actividad en GitHub
 
 <div align="center">
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=jmanzanilla-devops&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f14)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jmanzanilla-devops&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f14)
+![Seguidores](https://img.shields.io/github/followers/jmanzanilla-devops?style=for-the-badge&logo=github&label=Seguidores&color=0b0f14)
+![Último commit](https://img.shields.io/github/last-commit/jmanzanilla-devops/coach-fit-app?style=for-the-badge&logo=git&label=%C3%9Altimo%20commit&color=10b981)
+![Commits](https://img.shields.io/github/commit-activity/t/jmanzanilla-devops/coach-fit-app?style=for-the-badge&logo=github&label=Commits&color=06b6d4)
+![Lenguaje principal](https://img.shields.io/github/languages/top/jmanzanilla-devops/coach-fit-app?style=for-the-badge&label=Lenguaje&color=f7df1e)
 
 </div>
